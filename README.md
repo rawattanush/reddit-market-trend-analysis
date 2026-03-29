@@ -74,6 +74,3 @@ Work in progress — actively refining data processing, trend detection, and sum
 - Selective image-based analysis for visual financial data  
 - Automated summarization pipelines for daily insights  
 - Integration with conversational or agent-based interfaces  
-
-## Author
-[Your Name]
